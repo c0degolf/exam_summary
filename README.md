@@ -38,7 +38,7 @@ preset/ 아래의 모든 avatar.md를 찾아 읽고, 기존 프리셋의 구성�
 | 위치 | 용도 |
 |---|---|
 | [prompt.md](prompt.md) | 현재 사용하는 2판. 제작 기준, 원고 태그, 설치·검수 방법, PDF 생성 코드가 들어 있다. |
-| [preset/](preset/) | 캐릭터별 말투, 화자 이름, 이미지 설정. [아리스·케이](preset/aris-kei/avatar.md)와 [아로나·프라나](preset/arona-plana/avatar.md)는 이미지가 포함되어 있다. |
+| [preset/](preset/) | 캐릭터별 말투, 화자 이름, 이미지 설정. [아리스·케이](preset/aris-kei/avatar.md)와 [아로나·프라나](preset/arona-plana/avatar.md) |
 | [output/pdf/](output/pdf/) | 완성된 정리본.|
 | [archive/](archive/) | 이전 판을 확인하거나 예전 작업을 재현할 때 사용하는 [1판 프롬프트](archive/summary_prompt.md). |
 
